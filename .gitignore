@@ -1,0 +1,23 @@
+# Virtual Environments 
+.venv/
+venv/
+ENV/
+
+# Python Cache & Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Environment Variables & Secrets
+.env
+.env.local
+
+# IDE Specific (VS Code & PyCharm)
+.vscode/
+.idea/
+*.swp
+
+# OS Specific
+.DS_Store
